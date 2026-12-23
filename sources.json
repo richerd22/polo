@@ -316,7 +316,8 @@
   "citation": "mxdwn (Maggie Tuesday Reynolds) - \"Coachella 2012 Sells Out Both Weekends Within Hours Of Opening Ticket Sales\" - 2012-01-13 - https://music.mxdwn.com/2012/01/13/news/coachella-2012-sells-out-both-weekends-within-hours-opening-ticket-sales/amp/",
   "url": "https://music.mxdwn.com/2012/01/13/news/coachella-2012-sells-out-both-weekends-within-hours-opening-ticket-sales/amp/",
   "chapters": [
-   "beginning"
+   "beginning",
+   "field-notes"
   ]
  },
  {
@@ -500,7 +501,8 @@
   "url": "https://www.digitalmusicnews.com/2025/04/07/coachella-weekend-2-passes-dropping-below-face-value/",
   "chapters": [
    "years",
-   "money"
+   "money",
+   "field-notes"
   ]
  },
  {
@@ -1467,7 +1469,8 @@
   "citation": "Mic Drop Music (Cheyenne Leitch), citing Billboard - \"Coachella 2026 Doubles Down on Its Electronic Core\" - 2026-01-30 - https://micdropmusic.com/?p=31335",
   "url": "https://micdropmusic.com/?p=31335",
   "chapters": [
-   "stages"
+   "stages",
+   "field-notes"
   ]
  },
  {
@@ -2166,7 +2169,8 @@
   "citation": "Stereogum (Rachel Brodsky) - \"Frank Ocean Pulls Out Of Coachella Weekend 2\" - 2023-04-19 - https://stereogum.com/2220996/frank-ocean-pulls-out-of-coachella-weekend-2/news",
   "url": "https://stereogum.com/2220996/frank-ocean-pulls-out-of-coachella-weekend-2/news",
   "chapters": [
-   "moments"
+   "moments",
+   "field-notes"
   ]
  },
  {
@@ -2175,7 +2179,8 @@
   "url": "https://loudwire.com/blink-182-coachella-2023-setlist-video-tom-delonge/",
   "chapters": [
    "moments",
-   "started"
+   "started",
+   "field-notes"
   ]
  },
  {
@@ -2346,7 +2351,8 @@
   "citation": "TheWrap (Alyssa Ray) - \"Coachella 2026: Sabrina Carpenter Brings Out Madonna, Geena Davis and Terry Crews as Surprise Guests\" - 2026-04-18 - https://www.thewrap.com/creative-content/music/coachella-2026-sabrina-carpenter-geena-davis-mid-set-monologue/",
   "url": "https://www.thewrap.com/creative-content/music/coachella-2026-sabrina-carpenter-geena-davis-mid-set-monologue/",
   "chapters": [
-   "moments"
+   "moments",
+   "field-notes"
   ]
  },
  {
@@ -2387,7 +2393,8 @@
   "url": "https://stereogum.com/2495497/anyma-coachella-set-canceled-due-to-wind/news",
   "chapters": [
    "moments",
-   "season"
+   "season",
+   "field-notes"
   ]
  },
  {
@@ -2403,7 +2410,8 @@
   "citation": "Variety Australia (Jem Aswad) - \"Madonna, SZA, Snoop, Olivia Rodrigo: Why Is Coachella Weekend 2 Crushing Weekend 1?\" - 2026-04-20 - https://au.variety.com/2026/music/global/madonna-sza-why-is-coachella-weekend-2-crushing-weekend-1-35656/",
   "url": "https://au.variety.com/2026/music/global/madonna-sza-why-is-coachella-weekend-2-crushing-weekend-1-35656/",
   "chapters": [
-   "moments"
+   "moments",
+   "field-notes"
   ]
  },
  {
@@ -4475,7 +4483,8 @@
   "citation": "Digital Music News (Ashley King) - \"Coachella Ticket Sales Remain Sluggish - Weekend 1 Still Not Sold Out, Weekend 2 Tickets Widely Available Across All Tiers\" - 2024-12-02 - https://www.digitalmusicnews.com/2024/12/02/coachella-ticket-sales-sluggish-weekend-2-widely-available/",
   "url": "https://www.digitalmusicnews.com/2024/12/02/coachella-ticket-sales-sluggish-weekend-2-widely-available/",
   "chapters": [
-   "money"
+   "money",
+   "field-notes"
   ]
  },
  {
@@ -5087,6 +5096,54 @@
   "url": "https://www.yahoo.com/entertainment/music/articles/headed-indio-lookout-coachella-billboards-181955932.html",
   "chapters": [
    "billboards"
+  ]
+ },
+ {
+  "n": 612,
+  "citation": "TicketNews (Editorial) - \"Coachella 2012 to span two weekends with identical lineup\" - 2011-06-01 - https://www.ticketnews.com/2011/06/coachella-2012-to-span-two-weekends-with-identical-lineup/",
+  "url": "https://www.ticketnews.com/2011/06/coachella-2012-to-span-two-weekends-with-identical-lineup/",
+  "chapters": [
+   "field-notes"
+  ]
+ },
+ {
+  "n": 613,
+  "citation": "Stereogum (Amrit Singh) - \"Coachella 2012 Will Be TWO Weekends\" - 2011-05-31 - https://stereogum.com/716312/coachella-2012-will-be-two-weekends/news",
+  "url": "https://stereogum.com/716312/coachella-2012-will-be-two-weekends/news",
+  "chapters": [
+   "field-notes"
+  ]
+ },
+ {
+  "n": 614,
+  "citation": "Fortune (Emily Price) - \"YouTube Will Stream Both Weekends of This Year's Coachella\" - 2019-01-04 - https://fortune.com/2019/01/04/youtube-will-stream-both-weekends-of-this-years-coachella/",
+  "url": "https://fortune.com/2019/01/04/youtube-will-stream-both-weekends-of-this-years-coachella/",
+  "chapters": [
+   "field-notes"
+  ]
+ },
+ {
+  "n": 615,
+  "citation": "Esquire (Matt Miller), read via Yahoo Entertainment - \"You Can't Stream Coachella 2018 Weekend Two\" - 2018-04-20, the only date the page shows - https://www.yahoo.com/news/apos-t-stream-coachella-2018-133000069.html",
+  "url": "https://www.yahoo.com/news/apos-t-stream-coachella-2018-133000069.html",
+  "chapters": [
+   "field-notes"
+  ]
+ },
+ {
+  "n": 616,
+  "citation": "TechCrunch (Aisha Malik) - \"YouTube will livestream all six Coachella stages across both weekends\" - 2023-04-03 - https://techcrunch.com/2023/04/03/youtube-will-livestream-all-six-coachella-stages-across-both-weekends/",
+  "url": "https://techcrunch.com/2023/04/03/youtube-will-livestream-all-six-coachella-stages-across-both-weekends/",
+  "chapters": [
+   "field-notes"
+  ]
+ },
+ {
+  "n": 617,
+  "citation": "YouTube Blog (The YouTube Team) - \"Coachella 2026 Weekend Two YouTube Preview\" - 2026-04-17 - https://blog.youtube/news-and-events/coachella-2026-weekend-two-preview/",
+  "url": "https://blog.youtube/news-and-events/coachella-2026-weekend-two-preview/",
+  "chapters": [
+   "field-notes"
   ]
  }
 ]
