@@ -191,9 +191,20 @@ def check_repo():
                 err(str(p.relative_to(ROOT)), "has EXIF metadata - strip it")
 
 
+def without_clock(page):
+    """The home page minus the festival clock's text, which build.py writes from today's date (the browser recomputes it).
+    The calendar data behind the clock is also in the page, and is still compared."""
+    page = re.sub(r'(id="clock-main">)[^<]*', r"\1", page)
+    return re.sub(r'(id="clock-sub">)[^<]*', r"\1", page)
+
+
 def check_built():
+    home = ROOT / "index.html"
+    committed = home.read_text(encoding="utf-8")
     before = subprocess.run(["git", "status", "--porcelain"], cwd=ROOT, capture_output=True, text=True).stdout
     subprocess.run([sys.executable, "build.py"], cwd=ROOT, check=True, capture_output=True)
+    if without_clock(home.read_text(encoding="utf-8")) == without_clock(committed):
+        home.write_text(committed, encoding="utf-8")  # only the countdown moved: a new day, not a stale build
     after = subprocess.run(["git", "status", "--porcelain"], cwd=ROOT, capture_output=True, text=True).stdout
     if after != before:
         err("build", "the committed HTML is out of date - run python3 build.py and commit the result:\n" + after)
