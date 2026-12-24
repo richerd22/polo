@@ -11,6 +11,7 @@ import datetime, html, json, pathlib, re
 import lineups
 import sys; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent / "tools"))
 import meta_pixel  # noqa: E402
+import about_note  # noqa: E402
 META_PIXEL = "2368576097306858"  # cold.fyi Deep Dives pixel; footer note links thirdpolararch.com/privacy
 
 ROOT = pathlib.Path(__file__).resolve().parent
@@ -673,7 +674,7 @@ def write(path, text):
     p = ROOT / path
     p.parent.mkdir(parents=True, exist_ok=True)
     if str(path).endswith(".html"):
-        text = meta_pixel.inject(text, META_PIXEL)[0]
+        text = about_note.inject(meta_pixel.inject(text, META_PIXEL)[0], "polo")
     p.write_text(text)
 
 
