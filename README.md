@@ -26,3 +26,7 @@ Independent. Not affiliated with Coachella, Goldenvoice or AEG.
 - Images: host only Richard's own photos, Creative Commons images (Wikimedia/Flickr, with author and license) and brand or label press kits. Everything else: link or embed the original post with credit, never copy it. Fan photos only with written permission and credit. Street View by link (coordinates + imagery date), never screenshots.
 - A board's `media` entries carry `license_kind`: `own`, `cc` or `press-kit`.
 - Project guide: Notion, "Polo - polo.cold.fyi (READ FIRST)".
+
+## Finding things
+
+After any build or edit, run `python3 src/findable.py` from the repo root. It reads `src/find.json` (page titles, front-page doors, heading wording, search words, links to other guides), updates the pages and writes `finds.json`. Safe to run twice.

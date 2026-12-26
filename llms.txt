@@ -56,3 +56,6 @@ About 48,514 words, 617 sources, updated November 2026. Not affiliated with Coac
 
 ## Every Coachella headliner
 - https://polo.cold.fyi/headliners/ - by year, and who has headlined more than once (data https://polo.cold.fyi/headliners.json)
+
+## Search data
+- Every passage with its heading, link and plain text: https://polo.cold.fyi/finds.json
