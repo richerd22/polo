@@ -7,6 +7,29 @@ LB = os.path.join(ROOT, 'src', 'labels.json')
 LCSS = '''@media(max-width:560px){svg[data-lk] text:not([transform]){transform-box:fill-box;transform-origin:left center;transform:scale(var(--lk,1))}
 svg[data-lk] text[text-anchor="middle"]:not([transform]){transform-origin:center}svg[data-lk] text[text-anchor="end"]:not([transform]){transform-origin:right center}
 :has(> svg[data-lw]){overflow-x:auto;overscroll-behavior-x:contain}svg[data-lw]{min-width:var(--lw);max-width:none}:has(> svg[data-lw]) > figcaption{position:sticky;left:0}}'''
+# phone: a data table reads as a stack of entries, nothing off to the side
+TCSS = '''@media(max-width:560px){table.dc[data-st],table.dc[data-st] tbody{display:block;width:100%;min-width:0}table.dc[data-st] thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+table.dc[data-st] tr:not([hidden]):not(.hide):not(.off){display:block;padding:14px 0}table.dc[data-st] td{display:block;width:auto;min-width:0;max-width:none;padding:0;border:0;white-space:normal;overflow-wrap:anywhere}table.dc[data-st] td+td{margin-top:6px}
+table.dc[data-st] td[data-h]{display:inline-block;margin-right:18px}table.dc[data-st] td[data-h]::before{content:attr(data-h) " ";font-size:.8em;opacity:.8}table.dc[data-st] td[data-dup]{display:none}
+table.dc[data-st] tbody tr{border-top:1px solid color-mix(in srgb,currentColor 22%,transparent)}table.dc[data-st] tbody tr:first-child{border-top:0}}'''
+def stack(m):
+    t = m.group(0); th = [html.unescape(re.sub(r'<[^>]+>', '', x)).strip() for x in re.findall(r'<th\b[^>]*>([\s\S]*?)</th>', t)]
+    if not th or re.search(r'(?:col|row)span', t): return t
+    def row(r):
+        s = r.group(0); c = re.findall(r'<td\b[^>]*>[\s\S]*?</td>', s)
+        if len(c) != len(th): return s
+        e = re.search(r'class="ex">([^<]*)', c[0]); e = [x.strip() for x in e.group(1).split('\u00b7')] if e else []
+        out = []
+        for i, d in enumerate(c):
+            d = re.sub(r'(<td[^>]*?) data-(?:h="[^"]*"|dup="1")', r'\1', d); x = re.sub(r'<[^>]+>', '', d).strip()
+            if 0 < i < len(c) - 1:
+                a = 'data-dup="1"' if not x or x in e else f'data-h="{html.escape(th[i], quote=True)}"' if len(x) < 34 else ''
+                if a: d = d.replace('<td', '<td ' + a, 1)
+            out.append(d)
+        i0 = s.index(c[0]); i1 = s.rindex('</td>') + 5
+        return s[:i0] + ''.join(out) + s[i1:]
+    t = re.sub(r'<tr\b[^>]*>(?:(?!</tr>)[\s\S])*<td[\s\S]*?</tr>', row, t)
+    return t if 'data-st' in t[:80] else t.replace('<table', '<table data-st="1"', 1)
 def short(s, n=160):
     s = html.unescape(s).strip()
     if len(s) <= n: return s
@@ -64,7 +87,8 @@ def main():
                 if not k or ' style="' in a: return a
                 return a[:-1] + (' data-lk="1"' if k[0] > 1 else '') + (' data-lw="1"' if k[1] else '') + f' style="--lk:{k[0]};--lw:{k[1]}px">'
             t = re.sub(r'<svg\b[^>]*>', lb, ''.join(parts))
-            add = cx + ('\n' + LCSS if 'data-lk="1"' in t or 'data-lw="1"' in t else '')
+            t = re.sub(r'<table\b[^>]*class="dc"[^>]*>[\s\S]*?</table>', stack, t)
+            add = cx + ('\n' + LCSS if 'data-lk="1"' in t or 'data-lw="1"' in t else '') + ('\n' + TCSS if 'data-st="1"' in t else '')
             if h1 > 1 or 'class="h1' in t:
                 css = '\n'.join(re.findall(r'<style(?! id="polish")[^>]*>([\s\S]*?)</style>', t))
                 css = re.sub(r'@(?:media|supports)[^{]*\{(?:[^{}]*\{[^{}]*\})*\s*\}', '', css)
