@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Polo - polo.cold.fyi</title>
-<meta name="description" content="A small browser polo game from polo.cold.fyi. Ride right-handed, respect the line of the ball, and play beginner 2v2 or expert 4v4 with handicaps, ride-offs, hooks and the real penalty ladder.">
+<meta name="description" content="A small browser polo game from polo.cold.fyi. Ride right-handed, respect the line of the ball, and play beginner 2v2 or expert 4v4 with handicaps, ride-offs…">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:,">
 <style>
@@ -165,7 +165,17 @@ body[data-st=halftime] #touch,body[data-st=interval] #touch,body[data-st=over] #
 .nextdoor{border-left:4px solid var(--find,var(--beam,#e6a800));padding:.15rem 0 .15rem .9rem}
 h3[id]{scroll-margin-top:1.2rem}h3:target{text-decoration:underline;text-decoration-thickness:.18em;text-underline-offset:.2em;text-decoration-color:var(--find,var(--beam,#e6a800))}
 @media (max-width:560px){#fn{grid-template-columns:1fr 1fr;gap:0 1rem}#fn a{font-size:1rem}.fbox{flex-wrap:wrap}#fq{flex:1 0 100%}#fr{flex:1}}
-</style></head>
+</style><style id="polish">/* readable text: 4.5 to 1 or better */
+@media(max-width:560px){.mast{flex-wrap:wrap;row-gap:.4rem}}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) a[id^="ref-"]{color:#b2320f}}:root[data-theme="light"] a[id^="ref-"]{color:#b2320f}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .foot .k{color:#b2376c}}:root[data-theme="light"] .foot .k{color:#b2376c}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .foot .k{color:#b2376c}}:root[data-theme="light"] .foot .k{color:#b2376c}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .sub{color:#76606b}}:root[data-theme="light"] .sub{color:#76606b}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) :is(.px-note,.px-note a){color:#7a6c70;opacity:1}}:root[data-theme="light"] :is(.px-note,.px-note a){color:#7a6c70;opacity:1}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .n{color:#c24429}}:root[data-theme="light"] .n{color:#c24429}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .short strong{color:#b2376c}}:root[data-theme="light"] .short strong{color:#b2376c}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .box-k{color:#76606b}}:root[data-theme="light"] .box-k{color:#76606b}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) #clock .k{color:#b3135c}}:root[data-theme="light"] #clock .k{color:#b3135c}</style></head>
 <body>
 <canvas id="game" role="img" aria-label="Top-down polo field"></canvas>
 <noscript><p style="position:relative;z-index:30;max-width:540px;margin:40px auto;padding:16px;font-family:Georgia,serif;background:#f3ead8;color:#1d1a16">POLO is a small top-down browser polo game from polo.cold.fyi. You ride a polo pony, swing a right-handed mallet, keep off the line of the ball and play four or six chukkers with real rules: right of way, ride-offs, hooks, handicaps and the penalty ladder. It needs JavaScript to run. The chapter about the polo club behind the festival is at <a href="/polo/">/polo/</a>.</p></noscript>

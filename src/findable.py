@@ -73,3 +73,7 @@ if os.path.exists('llms.txt'):
     l=rd('llms.txt'); ln=f"- Every passage with its heading, link and plain text: https://{rd('CNAME').strip()}/finds.json"
     if ln not in l: wr('llms.txt',l.rstrip('\n')+'\n\n## Search data\n'+ln+'\n')
 print(D['name'],n,len(finds),'passages',os.path.getsize('finds.json')//1000,'KB')
+
+# always last
+if __name__ == "__main__":
+    import polish; polish.main()
