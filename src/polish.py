@@ -63,8 +63,7 @@ def main():
                 g = re.search(r'aria-label="([^"]*)"', a); k = lab.get(' '.join(html.unescape(g.group(1)).split())) if g else None
                 if not k or ' style="' in a: return a
                 return a[:-1] + (' data-lk="1"' if k[0] > 1 else '') + (' data-lw="1"' if k[1] else '') + f' style="--lk:{k[0]};--lw:{k[1]}px">'
-            if lab: t = re.sub(r'<svg\b[^>]*>', lb, ''.join(parts))
-            else: t = ''.join(parts)
+            t = re.sub(r'<svg\b[^>]*>', lb, ''.join(parts))
             add = cx + ('\n' + LCSS if 'data-lk="1"' in t or 'data-lw="1"' in t else '')
             if h1 > 1 or 'class="h1' in t:
                 css = '\n'.join(re.findall(r'<style(?! id="polish")[^>]*>([\s\S]*?)</style>', t))
